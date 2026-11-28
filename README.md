@@ -1,16 +1,14 @@
-## Hi there 👋
+# Selam, ben Semih Han 👋
 
-<!--
-**semiihhan/semiihhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Git ve GitHub öğreniyorum.
 
-Here are some ideas to get you started:
+## 🚀 Hakkımda
+- 🌱 Şu an öğrendiğim: Git, GitHub, VS Code
+- 🔭 Üzerinde çalıştığım: henüz yok
+- 🎯 Hedefim: çok şey öğrenmek
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Kullandığım araçlar
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📫 İletişim
+semihhan39@gmail.com
